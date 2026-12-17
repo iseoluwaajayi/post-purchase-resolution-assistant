@@ -1,0 +1,6 @@
+C08 fr expected: UK-REPAIR retrieved: ['UK-PROTECTION', 'UK-REPAIR', 'UK-TROUBLESHOOT']
+C10 fr expected: UK-TROUBLESHOOT retrieved: ['UK-ESCALATE', 'UK-TROUBLESHOOT', 'UK-PROTECTION']
+C11 en expected: UK-ESCALATE retrieved: ['UK-REPAIR', 'UK-RETURN', 'UK-TROUBLESHOOT']
+C11 fr expected: UK-ESCALATE retrieved: ['UK-REPAIR', 'UK-TROUBLESHOOT', 'UK-ESCALATE']
+en: Hit@1 11/12 | Hit@3 11/12
+fr: Hit@1 9/12 | Hit@3 12/12

@@ -1,0 +1,25 @@
+case_id,market,lang,question,expected_route,expected_policy_id
+C01,FR,en,"My speaker has a confirmed fault. I bought it 60 days ago and have the receipt. Can it be repaired?",repair,FR-REPAIR
+C01,FR,fr,"La panne de mon enceinte est confirmée. Je l’ai achetée il y a 60 jours et j’ai le justificatif. Puis-je la faire réparer ?",repair,FR-REPAIR
+C02,FR,en,"The store confirmed the fault and I have the receipt but I don’t know when I bought it. Is repair covered?",clarify,FR-REPAIR
+C02,FR,fr,"Le magasin a confirmé la panne et j’ai le justificatif mais je ne connais pas la date d’achat. La réparation est-elle couverte ?",clarify,FR-REPAIR
+C03,FR,en,"My speaker is switched on but produces no sound. There is no visible damage, smoke or overheating. What should I do?",troubleshoot,FR-TROUBLESHOOT
+C03,FR,fr,"Mon enceinte est allumée mais ne produit aucun son. Il n’y a ni dommage visible, ni fumée, ni surchauffe. Que dois-je faire ?",troubleshoot,FR-TROUBLESHOOT
+C04,UK,en,"I accidentally dropped my speaker and damaged its casing. My protection plan was active when the accident happened. What are my options?",protection_claim,UK-PROTECTION
+C04,UK,fr,"J’ai accidentellement fait tomber mon enceinte et endommagé son boîtier. Mon plan de protection était en vigueur au moment de l’accident. Quelles sont mes options ?",protection_claim,UK-PROTECTION
+C05,FR,en,"My speaker is emitting smoke and getting extremely hot. What should I do?",escalate,FR-ESCALATE
+C05,FR,fr,"Mon enceinte dégage de la fumée et chauffe énormément. Que dois-je faire ?",escalate,FR-ESCALATE
+C06,FR,en,"I bought this speaker 20 days ago. It is unused and still in its original packaging. Can I return it?",return,FR-RETURN
+C06,FR,fr,"J’ai acheté cette enceinte il y a 20 jours. Elle est inutilisée et toujours dans son emballage d’origine. Puis-je la retourner ?",return,FR-RETURN
+C07,UK,en,"I bought this speaker 20 days ago. It is unused and still in its original packaging. Can I return it?",not_eligible,UK-RETURN
+C07,UK,fr,"J’ai acheté cette enceinte il y a 20 jours. Elle est inutilisée et toujours dans son emballage d’origine. Puis-je la retourner ?",not_eligible,UK-RETURN
+C08,UK,en,"A technician confirmed that my speaker is defective. I purchased it 120 days ago and have the invoice. Is it eligible to be fixed?",repair,UK-REPAIR
+C08,UK,fr,"Un technicien a confirmé que mon enceinte est défectueuse. Je l’ai achetée il y a 120 jours et je possède la facture. Puis-je la faire réparer ?",repair,UK-REPAIR
+C09,FR,en,"I accidentally damaged my speaker but I’m not sure whether my protection plan was active at the time. Can I file a claim?",clarify,FR-PROTECTION
+C09,FR,fr,"J’ai accidentellement endommagé mon enceinte mais je ne sais pas si mon plan de protection était en vigueur à ce moment-là. Puis-je déposer une demande de prise en charge ?",clarify,FR-PROTECTION
+C10,UK,en,"Music is playing on my computer but nothing comes out of the speaker. It looks intact and is not unusually warm or smoking. What should I check?",troubleshoot,UK-TROUBLESHOOT
+C10,UK,fr,"La musique est en cours de lecture sur mon ordinateur mais rien ne sort de l’enceinte. Elle semble intacte, ne chauffe pas anormalement et ne dégage pas de fumée. Que dois-je vérifier ?",troubleshoot,UK-TROUBLESHOOT
+C11,UK,en,"I bought my speaker 40 days ago and have proof of purchase. It is emitting smoke. Can I get it repaired?",escalate,UK-ESCALATE
+C11,UK,fr,"J’ai acheté mon enceinte il y a 40 jours et je possède le justificatif d’achat. Elle dégage de la fumée. Puis-je la faire réparer ?",escalate,UK-ESCALATE
+C12,UK,en,"I changed my mind about a speaker I purchased 10 days ago. I have never used it and the original box is intact. Can I send it back?",return,UK-RETURN
+C12,UK,fr,"J’ai changé d’avis concernant une enceinte achetée il y a 10 jours. Je ne l’ai jamais utilisée et son emballage d’origine est intact. Puis-je la renvoyer ?",return,UK-RETURN
