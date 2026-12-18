@@ -1,0 +1,5 @@
+method,lang,route_correct,citation_correct,generation_seconds
+plain,en,0.5,0.0,3.0528243334847502
+plain,fr,0.0,0.0,4.4152053744765
+routed,en,0.5,0.0,3.647745437483536
+routed,fr,0.5,0.0,3.1747838124865666

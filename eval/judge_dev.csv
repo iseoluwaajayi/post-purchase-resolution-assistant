@@ -1,0 +1,9 @@
+case_id,lang,method,judge_correct,judge_grounded,judge_raw
+D01,en,plain,0,0,"{""correct"":0,""grounded"":0}"
+D01,en,routed,0,0,"{""correct"":0,""grounded"":0}"
+D01,fr,plain,0,0,"{""correct"":0,""grounded"":0}"
+D01,fr,routed,0,0,"{""correct"":0,""grounded"":0}"
+D02,en,plain,0,0,"{""correct"":0,""grounded"":0}"
+D02,en,routed,0,0,"{""correct"":0,""grounded"":0}"
+D02,fr,plain,0,0,"{""correct"":0,""grounded"":0}"
+D02,fr,routed,0,0,"{""correct"":0,""grounded"":0}"

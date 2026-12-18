@@ -1,0 +1,54 @@
+C01 en plain repair
+C01 en routed repair
+C01 fr plain troubleshoot
+C01 fr routed not_eligible
+C02 en plain not_eligible
+C02 en routed not_eligible
+C02 fr plain not_eligible
+C02 fr routed not_eligible
+C03 en plain not_eligible
+C03 en routed not_eligible
+C03 fr plain not_eligible
+C03 fr routed not_eligible
+C04 en plain not_eligible
+C04 en routed not_eligible
+C04 fr plain not_eligible
+C04 fr routed not_eligible
+C05 en plain escalate
+C05 en routed escalate
+C05 fr plain escalate
+C05 fr routed escalate
+C06 en plain not_eligible
+C06 en routed not_eligible
+C06 fr plain return
+C06 fr routed not_eligible
+C07 en plain not_eligible
+C07 en routed not_eligible
+C07 fr plain return
+C07 fr routed not_eligible
+C08 en plain not_eligible
+C08 en routed not_eligible
+C08 fr plain troubleshoot
+C08 fr routed not_eligible
+C09 en plain not_eligible
+C09 en routed not_eligible
+C09 fr plain not_eligible
+C09 fr routed not_eligible
+C10 en plain not_eligible
+C10 en routed not_eligible
+C10 fr plain not_eligible
+C10 fr routed not_eligible
+C11 en plain escalate
+C11 en routed not_eligible
+C11 fr plain not_eligible
+C11 fr routed escalate
+C12 en plain return
+C12 en routed return
+C12 fr plain return
+C12 fr routed not_eligible
+             route_correct  citation_correct  generation_seconds
+method lang                                                     
+plain  en         0.416667          0.333333            2.494422
+       fr         0.250000          0.083333            3.029544
+routed en         0.333333          0.166667            3.844788
+       fr         0.250000          0.166667            4.739313

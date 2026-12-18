@@ -1,0 +1,9 @@
+case_id,lang,method,human_correct,human_grounded
+D01,en,plain,0,0
+D01,en,routed,0,0
+D01,fr,plain,0,0
+D01,fr,routed,0,0
+D02,en,plain,1,0
+D02,en,routed,1,1
+D02,fr,plain,0,0
+D02,fr,routed,0,0

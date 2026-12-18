@@ -1,0 +1,5 @@
+case_id,market,lang,question,expected_route,expected_policy_id
+D01,FR,en,"I have an unused speaker purchased 12 days ago but cannot remember whether I kept the original packaging. Can I return it?",clarify,FR-RETURN
+D01,FR,fr,"J’ai une enceinte inutilisée achetée il y a 12 jours mais je ne sais plus si j’ai conservé son emballage d’origine. Puis-je la retourner ?",clarify,FR-RETURN
+D02,UK,en,"The technician confirmed a fault. I have my receipt and purchased the speaker 220 days ago. Am I eligible for repair?",not_eligible,UK-REPAIR
+D02,UK,fr,"Le technicien a confirmé une panne. J’ai mon justificatif et j’ai acheté l’enceinte il y a 220 jours. Puis-je bénéficier d’une réparation ?",not_eligible,UK-REPAIR

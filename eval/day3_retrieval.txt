@@ -1,0 +1,4 @@
+BM25  en: Hit@1=91.7% | Hit@3=91.7%
+BM25  fr: Hit@1=75.0% | Hit@3=100.0%
+Dense en: Hit@1=91.7% | Hit@3=100.0%
+Dense fr: Hit@1=91.7% | Hit@3=100.0%
