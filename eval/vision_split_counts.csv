@@ -1,0 +1,4 @@
+split,anomaly,normal
+test,40,400
+train,48,480
+val,12,121

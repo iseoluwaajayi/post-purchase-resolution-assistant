@@ -1,0 +1,9 @@
+HOG + SVM
+[[313  87]
+ [  5  35]]
+Frozen ResNet18 + Linear
+[[376  24]
+ [ 13  27]]
+                   model  accuracy  macro_f1  anomaly_recall
+               HOG + SVM  0.790909  0.651983           0.875
+Frozen ResNet18 + Linear  0.915909  0.773256           0.675
